@@ -22,3 +22,7 @@
 Homestead.json
 Homestead.yaml
 Thumbs.db
+
+# Dokumen laporan dan naskah video: disimpan lokal saja, tidak di-commit
+/DOKUMENTASI_SCRIPT_VIDEO.*
+/LAPORAN_UAS_PAKET_D.*
